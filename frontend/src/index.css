@@ -1,0 +1,60 @@
+/* Global */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Poppins", Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(135deg,#eef2ff,#f8fafc);
+  min-height: 100vh;
+  color: #111827;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg,#4f46e5,#4338ca);
+  padding: 12px 20px;
+  color: white;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+.logo { font-weight: 700; cursor: pointer; color: #fef3c7; }
+.nav-links { display:flex; gap:10px; align-items:center; }
+.btn { padding:6px 14px; border-radius:8px; border:none; cursor:pointer; background:white; color:#4338ca; font-weight:600; }
+.btn:hover { transform: translateY(-2px); }
+.logout { background:#ef4444; color:white; }
+
+/* Auth card */
+.auth-container {
+  width: 360px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.08);
+  animation: cardIn .5s ease both;
+}
+.auth-container h2 { text-align:center; color:#4f46e5; margin: 0 0 18px 0; }
+.auth-container label { display:block; margin-top:10px; font-size:13px; color:#374151; }
+.auth-container input {
+  width:100%; padding:10px 12px; margin-top:6px; border:1px solid #e6e9ef; border-radius:8px;
+  transition: box-shadow .2s, border-color .2s;
+}
+.auth-container input:focus { outline:none; border-color:#6366f1; box-shadow:0 6px 18px rgba(99,102,241,0.12); }
+.auth-container button {
+  width:100%; margin-top:16px; padding:12px; border-radius:10px; border:none; background:#6366f1; color:white; font-weight:700;
+}
+.toggle-link { text-align:center; margin-top:12px; color:#2563eb; cursor:pointer; text-decoration:underline; }
+
+/* Messages */
+.msg { text-align:center; margin-top:10px; font-size:14px; color:#dc2626; }
+.success { color:#16a34a; }
+
+/* Dashboard */
+.container { max-width:900px; margin:30px auto; padding:20px; }
+
+/* Animations */
+@keyframes cardIn {
+  from { opacity:0; transform: translateY(18px); }
+  to { opacity:1; transform: translateY(0); }
+}

@@ -1,0 +1,71 @@
+/* Ensure body + root take full space */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full page background */
+.dashboard-container {
+  height: 100vh;
+  width: 100vw; /* ✅ force full viewport width */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  animation: fadeIn 1s ease-in-out;
+  overflow: hidden;
+}
+
+/* Card Styling */
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 420px;
+  max-width: 90%; /* ✅ responsive */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.8s ease;
+  text-align: center;
+}
+
+/* Heading */
+.dashboard-card h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  animation: glow 2s infinite alternate;
+}
+
+/* Info items */
+.dashboard-info {
+  margin: 15px 0;
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.dashboard-info:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ffed6f, 0 0 20px #ff6f61; }
+  to { text-shadow: 0 0 20px #6fff8f, 0 0 40px #4fc3f7; }
+}
